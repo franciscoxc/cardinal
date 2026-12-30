@@ -1,5 +1,12 @@
 <div align="center">
-  <img src="cardinal/mac-icon_1024x1024.png" alt="Cardinal icon" width="120" height="120">
+  <p align="center">
+    <a href="https://franxc.com/en/cardinal/">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="doc/pub/cardinal-drawers-still.png">
+        <img src="doc/pub/cardinal-drawers.webp" alt="Someone types “report march”. The right drawer of a card catalog slides open and a red cardinal lands on the card.">
+      </picture>
+    </a>
+  </p>
   <h1>Cardinal</h1>
   <p>Fastest and most accurate file search app for macOS, with the search brought up to the surface.</p>
   <p>
